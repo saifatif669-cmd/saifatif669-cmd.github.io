@@ -1,1 +1,12 @@
-
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.saifatif669_cmd.twa",
+      "sha256_cert_fingerprints": [
+        "27:B3:C8:35:4A:F6:C0:69:E9:17:5D:82:3F:C8:7B:F5:53:F0:3B:58:55:3D:26:9A:1C:73:17:62:86:6D:8E:92"
+      ]
+    }
+  }
+]
